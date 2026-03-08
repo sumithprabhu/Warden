@@ -16,3 +16,6 @@ out/
 .DS_Store
 .idea/
 .vscode/
+
+# added 2026-03-08
+*.log
