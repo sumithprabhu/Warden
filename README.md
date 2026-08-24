@@ -73,3 +73,5 @@ Warden is a private payroll platform that uses zero knowledge proofs to make sal
 <!-- update 2026-01-10 #1 -->
 
 <!-- update 2026-03-08 #2 -->
+
+<!-- update 2026-08-24 #4 -->
